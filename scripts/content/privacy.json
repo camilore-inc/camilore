@@ -13,6 +13,7 @@
     "text": {
       "navHome": "Accueil",
       "navPrivacy": "Confidentialité",
+      "navBlog": "Blogue",
       "eyebrow": "Confiance, clarté et respect de vos données",
       "title": "Politique de confidentialité",
       "intro": "Cette page explique comment Camilore Inc. collecte, utilise, protège et conserve les données liées à son site web d’entreprise, camilore.com.",
@@ -54,6 +55,7 @@
     "text": {
       "navHome": "Home",
       "navPrivacy": "Privacy",
+      "navBlog": "Blog",
       "eyebrow": "Trust, clarity, and respect for your data",
       "title": "Privacy Policy",
       "intro": "This page explains how Camilore Inc. collects, uses, protects, and stores data related to its corporate website, camilore.com.",
@@ -95,6 +97,7 @@
     "text": {
       "navHome": "Inicio",
       "navPrivacy": "Privacidad",
+      "navBlog": "Blog",
       "eyebrow": "Confianza, claridad y respeto por tus datos",
       "title": "Política de privacidad",
       "intro": "Esta página explica cómo Camilore Inc. recopila, utiliza, protege y conserva los datos relacionados con su sitio web corporativo, camilore.com.",

@@ -5,6 +5,8 @@ Each page exists once per language, with its text already in the HTML:
 
     /                    /en/                    /es/
     /privacy.html        /en/privacy.html        /es/privacy.html
+    /blog/               /en/blog/               /es/blog/
+    /blog/<slug>.html    /en/blog/<slug>.html    /es/blog/<slug>.html
 
 Search engines index every language (one URL per language, linked with
 hreflang), and nothing depends on JavaScript. The French pages at the root are
@@ -14,7 +16,12 @@ markup of the root page), then run:
 
     python3 scripts/build_pages.py
 
-It rewrites all six pages, sitemap.xml and the duplicate-page redirects, then
+The blog is built from scripts/content/blog.json into the privacy page's
+layout (header, footer and styles), one page per post plus an index. A post
+with "draft": true is not built, and a page left from a removed or drafted post
+is deleted.
+
+It rewrites every page, sitemap.xml and the duplicate-page redirects, then
 checks the result. Standard library only.
 """
 
@@ -34,14 +41,38 @@ ORG_ID = f"{BASE}/#organization"
 JMD = "https://jaxmaxdelta.com"
 
 
+def blog() -> dict:
+    return json.loads((ROOT / "scripts" / "content" / "blog.json").read_text(encoding="utf-8"))
+
+
+def posts() -> list[dict]:
+    """Published posts, newest first."""
+    return sorted((p for p in blog()["posts"] if not p.get("draft")), key=lambda p: p["date"], reverse=True)
+
+
+def all_pages() -> list[str]:
+    """Every built page: the template pages, the blog index and one 'post:<slug>' per post."""
+    return [*PAGES, "blog", *(f"post:{p['slug']}" for p in posts())]
+
+
 def path_of(page: str, lang: str) -> str:
-    """Public path of a page in a language ('/', '/en/privacy.html', ...)."""
+    """Public path of a page in a language ('/', '/en/privacy.html', '/blog/x.html', ...)."""
     prefix = "/" if lang == "fr" else f"/{lang}/"
-    return prefix if page == "home" else f"{prefix}{PAGES[page]}"
+    if page == "home":
+        return prefix
+    if page == "blog":
+        return f"{prefix}blog/"
+    if page.startswith("post:"):
+        return f"{prefix}blog/{page[5:]}.html"
+    return f"{prefix}{PAGES[page]}"
 
 
 def file_of(page: str, lang: str) -> Path:
     folder = ROOT if lang == "fr" else ROOT / lang
+    if page == "blog":
+        return folder / "blog" / "index.html"
+    if page.startswith("post:"):
+        return folder / "blog" / f"{page[5:]}.html"
     return folder / PAGES[page]
 
 
@@ -58,7 +89,7 @@ def head(page: str, lang: str, meta: dict) -> str:
         f'<link rel="canonical" href="{url}" />',
         *(f'<link rel="alternate" hreflang="{code}" href="{BASE}{path_of(page, code)}" />' for code in LANGS),
         f'<link rel="alternate" hreflang="x-default" href="{BASE}{path_of(page, "fr")}" />',
-        '<meta property="og:type" content="website" />',
+        f'<meta property="og:type" content="{"article" if page.startswith("post:") else "website"}" />',
         '<meta property="og:site_name" content="Camilore Inc." />',
         f'<meta property="og:locale" content="{LOCALES[lang]}" />',
         *(f'<meta property="og:locale:alternate" content="{LOCALES[code]}" />' for code in LANGS if code != lang),
@@ -73,6 +104,8 @@ def head(page: str, lang: str, meta: dict) -> str:
     ]
     if page == "home":
         lines.append(f'<script type="application/ld+json">{json.dumps(organization(lang, meta), ensure_ascii=False)}</script>')
+    if "posting" in meta:
+        lines.append(f'<script type="application/ld+json">{json.dumps(meta["posting"], ensure_ascii=False)}</script>')
     return "<!-- seo:start -->\n  " + "\n  ".join(lines) + "\n  <!-- seo:end -->"
 
 
@@ -154,6 +187,77 @@ def render(template: str, page: str, lang: str, content: dict) -> str:
     return re.sub(r'<a class="lang-btn[^"]*" data-lang-link="(\w+)"[^>]*>', switch, out)
 
 
+def long_date(iso: str, common: dict) -> str:
+    y, m, d = (int(part) for part in iso.split("-"))
+    day = "1er" if d == 1 and common["dateFormat"].startswith("{d} {month}") else str(d)
+    return common["dateFormat"].format(d=day, month=common["months"][m - 1], y=y)
+
+
+def blog_main(page: str, lang: str) -> str:
+    """The <main> of the blog index or of one post, in one language."""
+    common = blog()["common"][lang]
+    index_href = path_of("blog", lang)
+    if page == "blog":
+        items = "".join(
+            f'<article class="post-item"><p class="post-date"><time datetime="{p["date"]}">{long_date(p["date"], common)}</time></p>'
+            f'<h2><a href="{path_of("post:" + p["slug"], lang)}">{p[lang]["title"]}</a></h2>'
+            f'<p>{p[lang]["summary"]}</p>'
+            f'<p><a class="text-link" href="{path_of("post:" + p["slug"], lang)}">{common["readPost"]} →</a></p></article>'
+            for p in posts()
+        )
+        return (
+            '<main class="wrap">\n    <section class="hero">'
+            f'<div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>{common["indexEyebrow"]}</span></div>'
+            f'<h1>{common["indexTitle"]}</h1><p class="intro">{common["indexIntro"]}</p></section>\n'
+            f'    <section class="panel">{items}</section>\n  </main>'
+        )
+    post = next(p for p in posts() if p["slug"] == page[5:])
+    text = post[lang]
+    sections = "".join(
+        (f"<h2>{heading}</h2>" if heading else "") + "".join(f"<p>{para}</p>" for para in paras)
+        for heading, paras in text["body"]
+    )
+    return (
+        '<main class="wrap">\n    <section class="hero">'
+        f'<div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><a href="{index_href}">{common["indexEyebrow"]}</a></div>'
+        f'<h1>{text["title"]}</h1><p class="intro">{text["summary"]}</p></section>\n'
+        f'    <article class="panel post-body"><p class="post-date">{common["published"]} <time datetime="{post["date"]}">{long_date(post["date"], common)}</time> · {common["byline"]}</p>'
+        f'{sections}<p><a class="text-link" href="{index_href}">{common["backToBlog"]}</a></p></article>\n  </main>'
+    )
+
+
+def blog_meta(page: str, lang: str) -> dict:
+    common = blog()["common"][lang]
+    if page == "blog":
+        return {"title": common["indexMetaTitle"], "description": common["indexMetaDescription"]}
+    post = next(p for p in posts() if p["slug"] == page[5:])
+    text = post[lang]
+    return {
+        "title": f"{text['title']} — Camilore Inc.",
+        "description": text["description"],
+        "posting": {
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            "headline": text["title"],
+            "description": text["description"],
+            "datePublished": post["date"],
+            "inLanguage": lang,
+            "mainEntityOfPage": BASE + path_of(page, lang),
+            "author": {"@type": "Person", "name": common["author"]},
+            "publisher": {"@id": ORG_ID, "@type": "Organization", "name": "Camilore Inc."},
+        },
+    }
+
+
+def render_blog(template: str, page: str, lang: str, privacy: dict) -> str:
+    """A blog page in the privacy page's layout: its header, footer and styles."""
+    common = blog()["common"][lang]
+    keys = ("navHome", "navPrivacy", "navBlog", "footerCopy", "footerHome")
+    shell = re.sub(r'<main class="wrap">[\s\S]*?</main>', lambda _: blog_main(page, lang), template, count=1)
+    content = {"text": {key: common[key] for key in keys}, "aria": privacy[lang]["aria"], "meta": blog_meta(page, lang)}
+    return render(shell, page, lang, content)
+
+
 REDIRECT = """<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -174,7 +278,7 @@ REDIRECT = """<!DOCTYPE html>
 
 def sitemap() -> str:
     urls = []
-    for page in PAGES:
+    for page in all_pages():
         alts = "\n".join(
             f'    <xhtml:link rel="alternate" hreflang="{code}" href="{BASE}{path_of(page, code)}"/>' for code in LANGS
         ) + f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{path_of(page, "fr")}"/>'
@@ -189,7 +293,7 @@ def sitemap() -> str:
 
 def check() -> None:
     problems = []
-    for page in PAGES:
+    for page in all_pages():
         for lang in LANGS:
             source = file_of(page, lang).read_text(encoding="utf-8")
             label = file_of(page, lang).relative_to(ROOT)
@@ -219,6 +323,20 @@ def main() -> None:
             target = file_of(page, lang)
             target.parent.mkdir(exist_ok=True)
             target.write_text(render(template, page, lang, content[lang]), encoding="utf-8")
+    template = (ROOT / PAGES["privacy"]).read_text(encoding="utf-8")
+    privacy = json.loads((ROOT / "scripts" / "content" / "privacy.json").read_text(encoding="utf-8"))
+    built = set()
+    for page in ("blog", *(f"post:{p['slug']}" for p in posts())):
+        for lang in LANGS:
+            target = file_of(page, lang)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(render_blog(template, page, lang, privacy), encoding="utf-8")
+            built.add(target)
+    # A post that was removed or turned back into a draft must not stay online.
+    for lang in LANGS:
+        folder = file_of("blog", lang).parent
+        for stale in sorted(set(folder.glob("*.html")) - built):
+            stale.unlink()
     # The old *_light.html copies duplicated the pages; they now point to them.
     for old, page in (("index_light.html", "home"), ("privacy_light.html", "privacy")):
         target = path_of(page, "fr")
@@ -226,7 +344,7 @@ def main() -> None:
     (ROOT / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     check()
-    print(f"Built {len(PAGES) * len(LANGS)} pages, sitemap.xml, robots.txt and 2 redirects; checks passed.")
+    print(f"Built {len(all_pages()) * len(LANGS)} pages, sitemap.xml, robots.txt and 2 redirects; checks passed.")
 
 
 if __name__ == "__main__":

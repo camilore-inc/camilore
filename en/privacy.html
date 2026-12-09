@@ -67,6 +67,11 @@
     .footer { padding: 28px 0 60px; color: var(--muted); font-size: 0.95rem; }
     .footer-inner { display: flex; justify-content: space-between; gap: 18px; align-items: center; border-top: 1px solid rgba(36,49,66,0.08); padding-top: 26px; flex-wrap: wrap; }
     .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .post-item + .post-item { border-top: 1px solid rgba(36,49,66,0.08); margin-top: 22px; padding-top: 8px; }
+    .post-item h2 { margin-top: 6px; }
+    .post-date { margin: 0; font-size: 0.9rem; font-weight: 700; }
+    .post-item h2 a:hover, .post-item h2 a:focus-visible, .eyebrow a:hover, .eyebrow a:focus-visible { color: #2f7fb8; }
+    .text-link, .post-body p a { color: var(--text); font-weight: 700; text-decoration: underline; text-decoration-color: var(--blue); text-underline-offset: 3px; }
     @media (max-width: 760px) {
       .nav, .footer-inner { flex-direction: column; align-items: flex-start; }
       .header-right { width: 100%; justify-content: space-between; }
@@ -83,6 +88,7 @@
         <nav class="nav-links" data-i18n-aria="ariaNav" aria-label="Main navigation">
           <a data-href="home" href="/en/" data-i18n="navHome">Home</a>
           <a href="https://jaxmaxdelta.com/en/" data-jmd-path="">Jax Max Delta</a>
+          <a data-href="blog" href="/en/blog/" data-i18n="navBlog">Blog</a>
           <a data-href="privacy" href="/en/privacy.html" data-i18n="navPrivacy">Privacy</a>
         </nav>
         <nav class="lang-switcher" data-i18n-aria="ariaLang" aria-label="Language">
@@ -124,7 +130,7 @@
   <footer class="footer">
     <div class="wrap footer-inner">
       <div data-i18n="footerCopy">© 2026 Camilore Inc. All rights reserved.</div>
-      <div class="footer-links"><a data-href="home" href="/en/" data-i18n="footerHome">Home</a><a href="https://jaxmaxdelta.com/en/" data-jmd-path="">Jax Max Delta</a></div>
+      <div class="footer-links"><a data-href="home" href="/en/" data-i18n="footerHome">Home</a><a href="https://jaxmaxdelta.com/en/" data-jmd-path="">Jax Max Delta</a><a data-href="blog" href="/en/blog/" data-i18n="navBlog">Blog</a></div>
     </div>
   </footer>
   <!-- prefs:start -->

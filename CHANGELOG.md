@@ -2,6 +2,12 @@
 
 The camilore.com website has no version number. Entries are dated.
 
+## 2026-12-08 — Blog
+
+- **Blogue / Blog** at `/blog/`, `/en/blog/` and `/es/blog/`, built by `scripts/build_pages.py` from `scripts/content/blog.json` in the privacy page's layout. An index plus one page per post, each with `BlogPosting` structured data (publisher: the same Organization `@id` as the home page), canonical and hreflang links, and sitemap entries. A post marked `"draft": true` is not built, and its old page is removed.
+- First three posts: Jax Max Delta joins Camilore; Sakidoo joins Camilore; Camilore acquires the rights to a family finance app (left unnamed).
+- Blog link in the header of both pages and in their footers.
+
 ## 2026-11-23 — Search engines notified on every push
 
 - Google Search Console and Bing Webmaster Tools set up (owner contact@camilore.com, verified through the

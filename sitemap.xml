@@ -42,4 +42,88 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/privacy.html"/>
   </url>
+  <url>
+    <loc>https://camilore.com/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/en/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/es/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/blog/jax-max-delta-joins-camilore.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/jax-max-delta-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/jax-max-delta-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/jax-max-delta-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/jax-max-delta-joins-camilore.html"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/en/blog/jax-max-delta-joins-camilore.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/jax-max-delta-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/jax-max-delta-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/jax-max-delta-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/jax-max-delta-joins-camilore.html"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/es/blog/jax-max-delta-joins-camilore.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/jax-max-delta-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/jax-max-delta-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/jax-max-delta-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/jax-max-delta-joins-camilore.html"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/blog/sakidoo-joins-camilore.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/sakidoo-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/sakidoo-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/sakidoo-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/sakidoo-joins-camilore.html"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/en/blog/sakidoo-joins-camilore.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/sakidoo-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/sakidoo-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/sakidoo-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/sakidoo-joins-camilore.html"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/es/blog/sakidoo-joins-camilore.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/sakidoo-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/sakidoo-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/sakidoo-joins-camilore.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/sakidoo-joins-camilore.html"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/blog/family-finance-app-rights.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/family-finance-app-rights.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/family-finance-app-rights.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/family-finance-app-rights.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/family-finance-app-rights.html"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/en/blog/family-finance-app-rights.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/family-finance-app-rights.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/family-finance-app-rights.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/family-finance-app-rights.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/family-finance-app-rights.html"/>
+  </url>
+  <url>
+    <loc>https://camilore.com/es/blog/family-finance-app-rights.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://camilore.com/blog/family-finance-app-rights.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://camilore.com/en/blog/family-finance-app-rights.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://camilore.com/es/blog/family-finance-app-rights.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://camilore.com/blog/family-finance-app-rights.html"/>
+  </url>
 </urlset>

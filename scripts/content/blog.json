@@ -1,0 +1,376 @@
+{
+  "_about": "Camilore blog: an index at /blog/ and one page per post, in FR (root), EN and ES. Each post: slug, date (YYYY-MM-DD), draft (true = not built), and per language title, description, summary and body. body is a list of [heading or null, [paragraphs]]; paragraphs may hold simple inline HTML (links, strong). No valuations, share details or registration numbers here: see docs/marketing/launch-posts-drafts.md in JaxMaxDelta.",
+  "common": {
+    "fr": {
+      "navHome": "Accueil",
+      "navPrivacy": "Confidentialité",
+      "navBlog": "Blogue",
+      "footerCopy": "© 2026 Camilore Inc. Tous droits réservés.",
+      "footerHome": "Accueil",
+      "indexEyebrow": "Nouvelles de Camilore",
+      "indexTitle": "Blogue",
+      "indexIntro": "Les nouvelles de Camilore Inc. : nos produits, leur histoire et les décisions qui les façonnent.",
+      "indexMetaTitle": "Blogue — Camilore Inc.",
+      "indexMetaDescription": "Les nouvelles de Camilore Inc. : Jax Max Delta, Sakidoo et les produits que nous bâtissons au Québec.",
+      "readPost": "Lire l’article",
+      "backToBlog": "← Tous les articles",
+      "published": "Publié le",
+      "months": [
+        "janvier",
+        "février",
+        "mars",
+        "avril",
+        "mai",
+        "juin",
+        "juillet",
+        "août",
+        "septembre",
+        "octobre",
+        "novembre",
+        "décembre"
+      ],
+      "dateFormat": "{d} {month} {y}",
+      "byline": "Marc Beaudry, président de Camilore Inc.",
+      "author": "Marc Beaudry"
+    },
+    "en": {
+      "navHome": "Home",
+      "navPrivacy": "Privacy",
+      "navBlog": "Blog",
+      "footerCopy": "© 2026 Camilore Inc. All rights reserved.",
+      "footerHome": "Home",
+      "indexEyebrow": "Camilore news",
+      "indexTitle": "Blog",
+      "indexIntro": "News from Camilore Inc.: our products, their stories and the decisions that shape them.",
+      "indexMetaTitle": "Blog — Camilore Inc.",
+      "indexMetaDescription": "News from Camilore Inc.: Jax Max Delta, Sakidoo and the products we build in Québec.",
+      "readPost": "Read the post",
+      "backToBlog": "← All posts",
+      "published": "Published",
+      "months": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "dateFormat": "{month} {d}, {y}",
+      "byline": "Marc Beaudry, President, Camilore Inc.",
+      "author": "Marc Beaudry"
+    },
+    "es": {
+      "navHome": "Inicio",
+      "navPrivacy": "Privacidad",
+      "navBlog": "Blog",
+      "footerCopy": "© 2026 Camilore Inc. Todos los derechos reservados.",
+      "footerHome": "Inicio",
+      "indexEyebrow": "Noticias de Camilore",
+      "indexTitle": "Blog",
+      "indexIntro": "Noticias de Camilore Inc.: nuestros productos, su historia y las decisiones que les dan forma.",
+      "indexMetaTitle": "Blog — Camilore Inc.",
+      "indexMetaDescription": "Noticias de Camilore Inc.: Jax Max Delta, Sakidoo y los productos que creamos en Quebec.",
+      "readPost": "Leer el artículo",
+      "backToBlog": "← Todos los artículos",
+      "published": "Publicado el",
+      "months": [
+        "enero",
+        "febrero",
+        "marzo",
+        "abril",
+        "mayo",
+        "junio",
+        "julio",
+        "agosto",
+        "septiembre",
+        "octubre",
+        "noviembre",
+        "diciembre"
+      ],
+      "dateFormat": "{d} de {month} de {y}",
+      "byline": "Marc Beaudry, presidente de Camilore Inc.",
+      "author": "Marc Beaudry"
+    }
+  },
+  "posts": [
+    {
+      "slug": "jax-max-delta-joins-camilore",
+      "date": "2026-12-08",
+      "draft": false,
+      "fr": {
+        "title": "Jax Max Delta est maintenant un produit de Camilore Inc.",
+        "description": "Depuis le 8 octobre 2026, Camilore Inc. détient tous les droits sur Jax Max Delta, l’ingénieur de course sur iPhone pour les pilotes virtuels de F1.",
+        "summary": "Le 8 octobre 2026, Camilore a pris possession de son premier produit : l’application, Telemetry Lab, le nom et le site jaxmaxdelta.com.",
+        "body": [
+          [
+            null,
+            [
+              "Camilore Inc. a été constituée le 1er octobre 2026. Une semaine plus tard, le 8 octobre, elle prenait possession de son premier produit : <strong>Jax Max Delta</strong>.",
+              "Jax Max Delta est né en mars 2026 dans mon cockpit de course. Je cours chaque semaine en ligue sur Xbox et je voulais un vrai ingénieur à la radio, sans PC et sans envoyer mes données à qui que ce soit. Pendant sept mois, je l’ai conçu, codé et testé comme projet personnel."
+            ]
+          ],
+          [
+            "Ce que Camilore a repris",
+            [
+              "Le 8 octobre, j’ai cédé à Camilore l’ensemble du projet : l’application et son code ; <strong>Telemetry Lab</strong>, l’outil indépendant qui sert à vérifier l’application avec de vraies courses enregistrées ; le corpus de test bâti à partir de mes propres courses ; le nom et la marque Jax Max Delta ; et le site jaxmaxdelta.com."
+            ]
+          ],
+          [
+            "Pourquoi une entreprise ?",
+            [
+              "Parce qu’une application que des pilotes utilisent chaque semaine mérite plus qu’un projet de fin de semaine : un éditeur clair dans l’App Store, un engagement envers la confidentialité et une continuité. Jax Max Delta est publié par Camilore Inc., et les données de course des pilotes restent sur leur iPhone. Camilore ne les reçoit jamais."
+            ]
+          ],
+          [
+            "Ce qui ne change pas",
+            [
+              "C’est toujours moi qui le développe, et je m’en sers toujours chaque semaine en course.",
+              "Jax Max Delta 1.0 arrive sur l’App Store, en français, en anglais et en espagnol. Pour le découvrir : <a href=\"https://jaxmaxdelta.com/fr/\">jaxmaxdelta.com</a>."
+            ]
+          ]
+        ]
+      },
+      "en": {
+        "title": "Jax Max Delta is now a Camilore Inc. product",
+        "description": "Since October 8, 2026, Camilore Inc. holds all rights to Jax Max Delta, the iPhone race engineer for F1 sim racers.",
+        "summary": "On October 8, 2026, Camilore took over its first product: the app, Telemetry Lab, the name and the jaxmaxdelta.com site.",
+        "body": [
+          [
+            null,
+            [
+              "Camilore Inc. was incorporated on October 1, 2026. A week later, on October 8, it took over its first product: <strong>Jax Max Delta</strong>.",
+              "Jax Max Delta started in March 2026, in my racing cockpit. I race in a league every week on Xbox and wanted a real engineer on the radio, without a PC and without sending my data to anyone. For seven months I designed, coded and tested it as a personal project."
+            ]
+          ],
+          [
+            "What Camilore took over",
+            [
+              "On October 8 I transferred the whole project to Camilore: the app and its code; <strong>Telemetry Lab</strong>, the separate tool that checks the app against real recorded races; the test library built from my own races; the Jax Max Delta name and brand; and jaxmaxdelta.com."
+            ]
+          ],
+          [
+            "Why a company?",
+            [
+              "Because an app drivers use every week deserves more than a weekend project: a clear publisher on the App Store, a commitment to privacy, and continuity. Jax Max Delta is published by Camilore Inc., and drivers’ racing data stays on their iPhone. Camilore never receives it."
+            ]
+          ],
+          [
+            "What doesn’t change",
+            [
+              "I still build it, and I still race with it every week.",
+              "Jax Max Delta 1.0 is coming to the App Store, in English, French and Spanish. See it at <a href=\"https://jaxmaxdelta.com/en/\">jaxmaxdelta.com</a>."
+            ]
+          ]
+        ]
+      },
+      "es": {
+        "title": "Jax Max Delta es ahora un producto de Camilore Inc.",
+        "description": "Desde el 8 de octubre de 2026, Camilore Inc. tiene todos los derechos sobre Jax Max Delta, el ingeniero de carrera para iPhone para pilotos virtuales de F1.",
+        "summary": "El 8 de octubre de 2026, Camilore asumió su primer producto: la aplicación, Telemetry Lab, el nombre y el sitio jaxmaxdelta.com.",
+        "body": [
+          [
+            null,
+            [
+              "Camilore Inc. se constituyó el 1 de octubre de 2026. Una semana después, el 8 de octubre, asumió su primer producto: <strong>Jax Max Delta</strong>.",
+              "Jax Max Delta nació en marzo de 2026 en mi cockpit de carreras. Corro cada semana en una liga en Xbox y quería un ingeniero de verdad en la radio, sin PC y sin enviar mis datos a nadie. Durante siete meses lo diseñé, programé y probé como proyecto personal."
+            ]
+          ],
+          [
+            "Lo que asumió Camilore",
+            [
+              "El 8 de octubre transferí a Camilore todo el proyecto: la aplicación y su código; <strong>Telemetry Lab</strong>, la herramienta independiente que verifica la aplicación con carreras reales grabadas; la biblioteca de pruebas creada a partir de mis propias carreras; el nombre y la marca Jax Max Delta; y jaxmaxdelta.com."
+            ]
+          ],
+          [
+            "¿Por qué una empresa?",
+            [
+              "Porque una aplicación que los pilotos usan cada semana merece más que un proyecto de fin de semana: un editor claro en el App Store, un compromiso con la privacidad y continuidad. Jax Max Delta lo publica Camilore Inc., y los datos de carrera de los pilotos se quedan en su iPhone. Camilore nunca los recibe."
+            ]
+          ],
+          [
+            "Lo que no cambia",
+            [
+              "Sigo desarrollándolo yo, y sigo corriendo con él cada semana.",
+              "Jax Max Delta 1.0 llega al App Store, en español, inglés y francés. Descúbrelo en <a href=\"https://jaxmaxdelta.com/es/\">jaxmaxdelta.com</a>."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "sakidoo-joins-camilore",
+      "date": "2026-12-08",
+      "draft": false,
+      "fr": {
+        "title": "Sakidoo rejoint Camilore",
+        "description": "Les jeux prêts à jouer de Sakidoo Studio, imaginés au Québec pour les rassemblements, font maintenant partie de Camilore Inc.",
+        "summary": "Le 8 octobre 2026, Camilore a aussi pris possession de Sakidoo, des jeux prêts à jouer pour les rassemblements, imaginés au Québec.",
+        "body": [
+          [
+            null,
+            [
+              "Le 8 octobre 2026, Camilore Inc. a aussi pris possession de <strong>Sakidoo</strong>, un projet de jeux prêts à jouer pour les rassemblements, imaginé et développé au Québec avant de rejoindre Camilore.",
+              "L’idée de Sakidoo est née après des années à préparer des fêtes de famille, des fins de semaine au chalet et des partys entre amis : rassembler d’avance tout ce qui fait jouer le monde, pour que la personne qui reçoit puisse, elle aussi, profiter de la soirée."
+            ]
+          ],
+          [
+            "Ce que Camilore a repris",
+            [
+              "Camilore détient maintenant le nom, l’identité visuelle, les concepts de jeux et le site <a href=\"https://sakidoostudio.com/\">sakidoostudio.com</a>."
+            ]
+          ],
+          [
+            "Pourquoi Sakidoo chez Camilore ?",
+            [
+              "On peut se demander ce qu’un jeu de société fait à côté d’un ingénieur de course. La réponse tient dans notre mission : des outils simples qui rendent les bons moments plus faciles. Pour Jax Max Delta, c’est la course ; pour Sakidoo, c’est la tablée.",
+              "Les premiers kits Sakidoo se préparent. Suivez <a href=\"https://sakidoostudio.com/\">sakidoostudio.com</a> pour leur arrivée."
+            ]
+          ]
+        ]
+      },
+      "en": {
+        "title": "Sakidoo joins Camilore",
+        "description": "Sakidoo Studio’s ready-to-play games for get-togethers, imagined in Québec, are now part of Camilore Inc.",
+        "summary": "On October 8, 2026, Camilore also took over Sakidoo, ready-to-play games for get-togethers, imagined in Québec.",
+        "body": [
+          [
+            null,
+            [
+              "On October 8, 2026, Camilore Inc. also took over <strong>Sakidoo</strong>, a line of ready-to-play games for get-togethers, imagined and developed in Québec before it joined Camilore.",
+              "Sakidoo came from years of hosting family gatherings, cottage weekends and parties with friends. The idea is to gather everything that gets people playing ahead of time, so the host can enjoy the evening too."
+            ]
+          ],
+          [
+            "What Camilore took over",
+            [
+              "Camilore now holds the name, the visual identity, the game concepts and the <a href=\"https://sakidoostudio.com/\">sakidoostudio.com</a> site."
+            ]
+          ],
+          [
+            "Why Sakidoo at Camilore?",
+            [
+              "You might ask what a party game is doing next to a race engineer. Our mission answers it: simple tools that make the good moments easier. For Jax Max Delta, that moment is the race; for Sakidoo, it’s the table.",
+              "The first Sakidoo kits are being prepared. Follow <a href=\"https://sakidoostudio.com/\">sakidoostudio.com</a> for their arrival."
+            ]
+          ]
+        ]
+      },
+      "es": {
+        "title": "Sakidoo se une a Camilore",
+        "description": "Los juegos listos para jugar de Sakidoo Studio, creados en Quebec para las reuniones, ahora forman parte de Camilore Inc.",
+        "summary": "El 8 de octubre de 2026, Camilore asumió también Sakidoo, juegos listos para jugar en reuniones, creados en Quebec.",
+        "body": [
+          [
+            null,
+            [
+              "El 8 de octubre de 2026, Camilore Inc. asumió también <strong>Sakidoo</strong>, un proyecto de juegos listos para jugar en reuniones, creado y desarrollado en Quebec antes de unirse a Camilore.",
+              "Sakidoo nació tras años de organizar fiestas familiares, fines de semana en la cabaña y reuniones con amigos. La idea es reunir de antemano todo lo que hace jugar a la gente, para que quien recibe también pueda disfrutar de la velada."
+            ]
+          ],
+          [
+            "Lo que asumió Camilore",
+            [
+              "Camilore tiene ahora el nombre, la identidad visual, los conceptos de juego y el sitio <a href=\"https://sakidoostudio.com/\">sakidoostudio.com</a>."
+            ]
+          ],
+          [
+            "¿Por qué Sakidoo en Camilore?",
+            [
+              "Uno podría preguntarse qué hace un juego de mesa junto a un ingeniero de carrera. Nuestra misión lo responde: herramientas simples que hacen más fáciles los buenos momentos. Para Jax Max Delta, ese momento es la carrera; para Sakidoo, es la mesa.",
+              "Los primeros kits de Sakidoo se están preparando. Sigue <a href=\"https://sakidoostudio.com/\">sakidoostudio.com</a> para su llegada."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "family-finance-app-rights",
+      "date": "2026-12-08",
+      "draft": false,
+      "fr": {
+        "title": "Camilore acquiert les droits d’une application de finances familiales",
+        "description": "Camilore Inc. détient depuis le 8 octobre 2026 tous les droits sur une application de gestion des finances familiales, en développement.",
+        "summary": "Une application pour répondre en quelques secondes aux vraies questions d’argent d’une famille, maintenant détenue par Camilore.",
+        "body": [
+          [
+            null,
+            [
+              "Le 8 octobre 2026, Camilore Inc. a acquis l’ensemble des droits sur une application de gestion des finances familiales que j’ai conçue et développée, ainsi que sur ses versions et appellations antérieures."
+            ]
+          ],
+          [
+            "L’idée",
+            [
+              "Elle part d’un constat simple : beaucoup de ménages gèrent leur argent dans un tableur qui devient vite difficile à suivre. L’application répond en quelques secondes à quelques questions concrètes : sommes-nous en meilleure position que le mois dernier ? Chaque compte a-t-il assez d’argent pour ce qui s’en vient ? Que pouvons-nous réellement dépenser ?",
+              "Ce n’est ni un logiciel comptable ni un budget par catégories. C’est un tableau de bord pour décider."
+            ]
+          ],
+          [
+            "La suite",
+            [
+              "L’application est en développement. Nous en reparlerons quand elle sera prête."
+            ]
+          ]
+        ]
+      },
+      "en": {
+        "title": "Camilore acquires the rights to a family finance app",
+        "description": "Since October 8, 2026, Camilore Inc. holds all rights to a family finance app now in development.",
+        "summary": "An app that answers a family’s real money questions in seconds, now owned by Camilore.",
+        "body": [
+          [
+            null,
+            [
+              "On October 8, 2026, Camilore Inc. acquired all rights to a family finance app I designed and built, including its earlier versions and names."
+            ]
+          ],
+          [
+            "The idea",
+            [
+              "It starts from a simple observation: many households run their money in a spreadsheet that quickly gets hard to follow. The app answers a few concrete questions in seconds: are we better off than last month? Does each account have enough for what’s coming? What can we actually spend?",
+              "It is not bookkeeping software or a category budget. It is a dashboard for deciding."
+            ]
+          ],
+          [
+            "What’s next",
+            [
+              "The app is in development. We’ll say more when it is ready."
+            ]
+          ]
+        ]
+      },
+      "es": {
+        "title": "Camilore adquiere los derechos de una aplicación de finanzas familiares",
+        "description": "Desde el 8 de octubre de 2026, Camilore Inc. tiene todos los derechos sobre una aplicación de finanzas familiares, en desarrollo.",
+        "summary": "Una aplicación que responde en segundos las preguntas reales de dinero de una familia, ahora propiedad de Camilore.",
+        "body": [
+          [
+            null,
+            [
+              "El 8 de octubre de 2026, Camilore Inc. adquirió todos los derechos sobre una aplicación de finanzas familiares que diseñé y desarrollé, incluidas sus versiones y nombres anteriores."
+            ]
+          ],
+          [
+            "La idea",
+            [
+              "Parte de una observación simple: muchos hogares manejan su dinero en una hoja de cálculo que pronto se vuelve difícil de seguir. La aplicación responde en segundos unas pocas preguntas concretas: ¿estamos mejor que el mes pasado? ¿Tiene cada cuenta suficiente para lo que viene? ¿Cuánto podemos gastar de verdad?",
+              "No es un programa de contabilidad ni un presupuesto por categorías. Es un panel para decidir."
+            ]
+          ],
+          [
+            "Lo que sigue",
+            [
+              "La aplicación está en desarrollo. Hablaremos de ella cuando esté lista."
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
