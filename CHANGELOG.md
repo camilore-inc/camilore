@@ -2,6 +2,11 @@
 
 The camilore.com website has no version number. Entries are dated.
 
+## 2026-12-30 — Jax Max Delta is on the App Store
+
+- New post, "Jax Max Delta is now on the App Store", in French, English and Spanish, with the download link.
+- The December 8 post says the app is on the App Store and links to it; it said "coming to the App Store".
+
 ## 2026-12-08 — Blog
 
 - **Blogue / Blog** at `/blog/`, `/en/blog/` and `/es/blog/`, built by `scripts/build_pages.py` from `scripts/content/blog.json` in the privacy page's layout. An index plus one page per post, each with `BlogPosting` structured data (publisher: the same Organization `@id` as the home page), canonical and hreflang links, and sitemap entries. A post marked `"draft": true` is not built, and its old page is removed.

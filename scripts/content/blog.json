@@ -100,6 +100,149 @@
   },
   "posts": [
     {
+      "slug": "jax-max-delta-app-store",
+      "date": "2026-12-30",
+      "draft": false,
+      "fr": {
+        "title": "Jax Max Delta est maintenant sur l’App Store",
+        "description": "Jax Max Delta, l’ingénieur de course virtuel de Camilore Inc. pour les jeux EA SPORTS F1, est disponible sur iPhone en français, en anglais et en espagnol.",
+        "summary": "Notre première application est disponible sur iPhone, en français, en anglais et en espagnol. Le téléchargement est gratuit.",
+        "body": [
+          [
+            null,
+            [
+              "<strong>Jax Max Delta</strong>, la première application de Camilore Inc., est maintenant sur l’App Store. C’est un ingénieur de course virtuel pour les personnes qui courent sur EA SPORTS F1 24, F1 25 et F1 26, sur Xbox, PlayStation ou PC.",
+              "<strong><a href=\"https://apps.apple.com/app/id6770316527\">Télécharger Jax Max Delta sur l’App Store</a></strong>"
+            ]
+          ],
+          [
+            "Ce que fait l’application",
+            [
+              "Le jeu envoie déjà ses données sur le réseau de la maison. L’iPhone les reçoit, posé à côté du volant. Jax parle au pilote pendant la course, le mur des stands montre où en sont les autres voitures, et la dernière session reste sur le téléphone pour être revue. Sur Xbox ou PlayStation, aucun PC n’est nécessaire."
+            ]
+          ],
+          [
+            "Pourquoi je l’ai créée",
+            [
+              "Je cours chaque semaine en ligue sur Xbox, toujours en vue cockpit. Je voulais ce qu’ont les vrais pilotes : quelqu’un au mur des stands qui voit tout et qui me dit seulement ce qui compte, quand j’ai le temps de l’entendre. Je ne l’ai pas trouvé, alors je l’ai bâti.",
+              "Je raconte toute l’histoire sur le site de l’application : <a href=\"https://jaxmaxdelta.com/fr/blog/why-i-built-jax-max-delta.html\">Pourquoi j’ai créé Jax Max Delta</a>."
+            ]
+          ],
+          [
+            "Ce que ça coûte",
+            [
+              "Le téléchargement est gratuit. Toutes les fonctions de Jax Pro sont gratuites dès la première ouverture, pendant 14 jours en ce moment, sans abonnement ni paiement. Ensuite, chacun choisit : un abonnement mensuel ou annuel, ou la version gratuite. Sans rien faire, on ne paie rien."
+            ]
+          ],
+          [
+            "Vos données de course restent à vous",
+            [
+              "Elles sont conservées sur votre iPhone, et dans votre propre iCloud si vous utilisez la sauvegarde ou l’archivage. Il n’y a aucun compte à créer, et Camilore ne reçoit aucune de vos données de course, sauf si vous choisissez de nous en envoyer."
+            ]
+          ],
+          [
+            "Et maintenant",
+            [
+              "Je continue de développer Jax Max Delta et de courir avec chaque semaine. Si vous l’essayez, dites-moi ce que votre ingénieur aurait dû vous dire : <a href=\"mailto:support@jaxmaxdelta.com\">support@jaxmaxdelta.com</a>. Pour en savoir plus : <a href=\"https://jaxmaxdelta.com/fr/\">jaxmaxdelta.com</a>.",
+              "Jax Max Delta est une application indépendante. Elle n’est ni affiliée à Electronic Arts ou à la Formule 1, ni approuvée par elles."
+            ]
+          ]
+        ]
+      },
+      "en": {
+        "title": "Jax Max Delta is now on the App Store",
+        "description": "Jax Max Delta, Camilore Inc.’s virtual race engineer for the EA SPORTS F1 games, is available on iPhone in English, French and Spanish.",
+        "summary": "Our first app is available on iPhone, in English, French and Spanish. It is free to download.",
+        "body": [
+          [
+            null,
+            [
+              "<strong>Jax Max Delta</strong>, the first app from Camilore Inc., is now on the App Store. It is a virtual race engineer for people who race EA SPORTS F1 24, F1 25 and F1 26 on Xbox, PlayStation or PC.",
+              "<strong><a href=\"https://apps.apple.com/app/id6770316527\">Download Jax Max Delta on the App Store</a></strong>"
+            ]
+          ],
+          [
+            "What the app does",
+            [
+              "The game already sends its data over your home network. The iPhone beside your wheel receives it. Jax talks to you during the race, the Pit Wall shows where the other cars are, and your latest session stays on your phone to review. On Xbox or PlayStation, you don’t need a PC."
+            ]
+          ],
+          [
+            "Why I built it",
+            [
+              "I race in a league every week on Xbox, always from the cockpit. I wanted what real drivers have: someone on the pit wall watching everything, who tells me only what matters, when I have room to hear it. I couldn’t find it, so I built it.",
+              "The full story is on the app’s own site: <a href=\"https://jaxmaxdelta.com/en/blog/why-i-built-jax-max-delta.html\">Why I built Jax Max Delta</a>."
+            ]
+          ],
+          [
+            "What it costs",
+            [
+              "The download is free. All of Jax Pro is free from the first time you open the app, for 14 days at the moment, with no subscription and no payment. After that, you choose: a monthly or yearly subscription, or the free version. If you do nothing, you pay nothing."
+            ]
+          ],
+          [
+            "Your racing data stays yours",
+            [
+              "It is kept on your iPhone, and in your own iCloud if you use backup or archive. There is no account to create, and Camilore never receives your racing data unless you choose to send us some."
+            ]
+          ],
+          [
+            "What’s next",
+            [
+              "I still build Jax Max Delta, and I still race with it every week. If you try it, tell me what your engineer should have said: <a href=\"mailto:support@jaxmaxdelta.com\">support@jaxmaxdelta.com</a>. Learn more at <a href=\"https://jaxmaxdelta.com/en/\">jaxmaxdelta.com</a>.",
+              "Jax Max Delta is an independent app. It is not affiliated with or endorsed by Electronic Arts or Formula 1."
+            ]
+          ]
+        ]
+      },
+      "es": {
+        "title": "Jax Max Delta ya está en el App Store",
+        "description": "Jax Max Delta, el ingeniero de carrera virtual de Camilore Inc. para los juegos EA SPORTS F1, está disponible en iPhone en español, inglés y francés.",
+        "summary": "Nuestra primera aplicación está disponible en iPhone, en español, inglés y francés. La descarga es gratis.",
+        "body": [
+          [
+            null,
+            [
+              "<strong>Jax Max Delta</strong>, la primera aplicación de Camilore Inc., ya está en el App Store. Es un ingeniero de carrera virtual para quienes corren en EA SPORTS F1 24, F1 25 y F1 26, en Xbox, PlayStation o PC.",
+              "<strong><a href=\"https://apps.apple.com/app/id6770316527\">Descargar Jax Max Delta en el App Store</a></strong>"
+            ]
+          ],
+          [
+            "Qué hace la aplicación",
+            [
+              "El juego ya envía sus datos por la red de tu casa. El iPhone, junto al volante, los recibe. Jax te habla durante la carrera, el muro de boxes muestra dónde están los demás coches y tu última sesión se queda en el teléfono para repasarla. En Xbox o PlayStation no necesitas un PC."
+            ]
+          ],
+          [
+            "Por qué la creé",
+            [
+              "Corro cada semana en una liga en Xbox, siempre en vista cockpit. Quería lo que tienen los pilotos de verdad: alguien en el muro de boxes que lo ve todo y me dice solo lo que importa, cuando tengo tiempo de escucharlo. No lo encontré, así que lo construí.",
+              "La historia completa está en el sitio de la aplicación: <a href=\"https://jaxmaxdelta.com/es/blog/why-i-built-jax-max-delta.html\">Por qué creé Jax Max Delta</a>."
+            ]
+          ],
+          [
+            "Cuánto cuesta",
+            [
+              "La descarga es gratis. Todo Jax Pro es gratis desde la primera vez que abres la app, durante 14 días actualmente, sin suscripción ni pago. Después eliges: una suscripción mensual o anual, o la versión gratuita. Si no haces nada, no pagas nada."
+            ]
+          ],
+          [
+            "Tus datos de carrera son tuyos",
+            [
+              "Se guardan en tu iPhone, y en tu propio iCloud si usas la copia de seguridad o el archivo. No hay que crear ninguna cuenta, y Camilore nunca recibe tus datos de carrera, salvo que decidas enviarnos algunos."
+            ]
+          ],
+          [
+            "Y ahora",
+            [
+              "Sigo desarrollando Jax Max Delta y corriendo con él cada semana. Si lo pruebas, cuéntame qué debería haberte dicho tu ingeniero: <a href=\"mailto:support@jaxmaxdelta.com\">support@jaxmaxdelta.com</a>. Más información en <a href=\"https://jaxmaxdelta.com/es/\">jaxmaxdelta.com</a>.",
+              "Jax Max Delta es una aplicación independiente. No está afiliada a Electronic Arts ni a la Fórmula 1, ni cuenta con su respaldo."
+            ]
+          ]
+        ]
+      }
+    },
+    {
       "slug": "jax-max-delta-joins-camilore",
       "date": "2026-12-08",
       "draft": false,
@@ -124,14 +267,14 @@
           [
             "Pourquoi une entreprise ?",
             [
-              "Parce qu’une application que des pilotes utilisent chaque semaine mérite plus qu’un projet de fin de semaine : un éditeur clair dans l’App Store, un engagement envers la confidentialité et une continuité. Jax Max Delta est publié par Camilore Inc., et les données de course des pilotes restent sur leur iPhone. Camilore ne les reçoit jamais."
+              "Parce qu’une application que des pilotes utilisent chaque semaine mérite plus qu’un projet de fin de semaine : un éditeur clair dans l’App Store, un engagement envers la confidentialité et une continuité. Jax Max Delta est publié par Camilore Inc., et les données de course des pilotes restent sur leur iPhone. Camilore ne les reçoit pas, sauf si un pilote choisit d’en envoyer."
             ]
           ],
           [
             "Ce qui ne change pas",
             [
               "C’est toujours moi qui le développe, et je m’en sers toujours chaque semaine en course.",
-              "Jax Max Delta 1.0 arrive sur l’App Store, en français, en anglais et en espagnol. Pour le découvrir : <a href=\"https://jaxmaxdelta.com/fr/\">jaxmaxdelta.com</a>."
+              "Jax Max Delta est maintenant <a href=\"https://apps.apple.com/app/id6770316527\">sur l’App Store</a>, en français, en anglais et en espagnol. Pour le découvrir : <a href=\"https://jaxmaxdelta.com/fr/\">jaxmaxdelta.com</a>."
             ]
           ]
         ]
@@ -157,14 +300,14 @@
           [
             "Why a company?",
             [
-              "Because an app drivers use every week deserves more than a weekend project: a clear publisher on the App Store, a commitment to privacy, and continuity. Jax Max Delta is published by Camilore Inc., and drivers’ racing data stays on their iPhone. Camilore never receives it."
+              "Because an app drivers use every week deserves more than a weekend project: a clear publisher on the App Store, a commitment to privacy, and continuity. Jax Max Delta is published by Camilore Inc., and drivers’ racing data stays on their iPhone. Camilore never receives it unless a driver chooses to send some."
             ]
           ],
           [
             "What doesn’t change",
             [
               "I still build it, and I still race with it every week.",
-              "Jax Max Delta 1.0 is coming to the App Store, in English, French and Spanish. See it at <a href=\"https://jaxmaxdelta.com/en/\">jaxmaxdelta.com</a>."
+              "Jax Max Delta is now <a href=\"https://apps.apple.com/app/id6770316527\">on the App Store</a>, in English, French and Spanish. See it at <a href=\"https://jaxmaxdelta.com/en/\">jaxmaxdelta.com</a>."
             ]
           ]
         ]
@@ -190,14 +333,14 @@
           [
             "¿Por qué una empresa?",
             [
-              "Porque una aplicación que los pilotos usan cada semana merece más que un proyecto de fin de semana: un editor claro en el App Store, un compromiso con la privacidad y continuidad. Jax Max Delta lo publica Camilore Inc., y los datos de carrera de los pilotos se quedan en su iPhone. Camilore nunca los recibe."
+              "Porque una aplicación que los pilotos usan cada semana merece más que un proyecto de fin de semana: un editor claro en el App Store, un compromiso con la privacidad y continuidad. Jax Max Delta lo publica Camilore Inc., y los datos de carrera de los pilotos se quedan en su iPhone. Camilore nunca los recibe, salvo que un piloto decida enviar algunos."
             ]
           ],
           [
             "Lo que no cambia",
             [
               "Sigo desarrollándolo yo, y sigo corriendo con él cada semana.",
-              "Jax Max Delta 1.0 llega al App Store, en español, inglés y francés. Descúbrelo en <a href=\"https://jaxmaxdelta.com/es/\">jaxmaxdelta.com</a>."
+              "Jax Max Delta ya está <a href=\"https://apps.apple.com/app/id6770316527\">en el App Store</a>, en español, inglés y francés. Descúbrelo en <a href=\"https://jaxmaxdelta.com/es/\">jaxmaxdelta.com</a>."
             ]
           ]
         ]
