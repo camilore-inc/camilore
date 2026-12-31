@@ -31,7 +31,8 @@
       ],
       "dateFormat": "{d} {month} {y}",
       "byline": "Marc Beaudry, président de Camilore Inc.",
-      "author": "Marc Beaudry"
+      "author": "Marc Beaudry",
+      "appleCredit": "Apple, le logo Apple et iPhone sont des marques de commerce d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc."
     },
     "en": {
       "navHome": "Home",
@@ -63,7 +64,8 @@
       ],
       "dateFormat": "{month} {d}, {y}",
       "byline": "Marc Beaudry, President, Camilore Inc.",
-      "author": "Marc Beaudry"
+      "author": "Marc Beaudry",
+      "appleCredit": "Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc."
     },
     "es": {
       "navHome": "Inicio",
@@ -95,7 +97,8 @@
       ],
       "dateFormat": "{d} de {month} de {y}",
       "byline": "Marc Beaudry, presidente de Camilore Inc.",
-      "author": "Marc Beaudry"
+      "author": "Marc Beaudry",
+      "appleCredit": "Apple, el logotipo de Apple y iPhone son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc."
     }
   },
   "posts": [
@@ -112,7 +115,7 @@
             null,
             [
               "<strong>Jax Max Delta</strong>, la première application de Camilore Inc., est maintenant sur l’App Store. C’est un ingénieur de course virtuel pour les personnes qui courent sur EA SPORTS F1 24, F1 25 et F1 26, sur Xbox, PlayStation ou PC.",
-              "<strong><a href=\"https://apps.apple.com/app/id6770316527\">Télécharger Jax Max Delta sur l’App Store</a></strong>"
+              "<a class=\"store-badge\" href=\"\"></a>"
             ]
           ],
           [
@@ -158,7 +161,7 @@
             null,
             [
               "<strong>Jax Max Delta</strong>, the first app from Camilore Inc., is now on the App Store. It is a virtual race engineer for people who race EA SPORTS F1 24, F1 25 and F1 26 on Xbox, PlayStation or PC.",
-              "<strong><a href=\"https://apps.apple.com/app/id6770316527\">Download Jax Max Delta on the App Store</a></strong>"
+              "<a class=\"store-badge\" href=\"\"></a>"
             ]
           ],
           [
@@ -204,7 +207,7 @@
             null,
             [
               "<strong>Jax Max Delta</strong>, la primera aplicación de Camilore Inc., ya está en el App Store. Es un ingeniero de carrera virtual para quienes corren en EA SPORTS F1 24, F1 25 y F1 26, en Xbox, PlayStation o PC.",
-              "<strong><a href=\"https://apps.apple.com/app/id6770316527\">Descargar Jax Max Delta en el App Store</a></strong>"
+              "<a class=\"store-badge\" href=\"\"></a>"
             ]
           ],
           [
@@ -274,7 +277,8 @@
             "Ce qui ne change pas",
             [
               "C’est toujours moi qui le développe, et je m’en sers toujours chaque semaine en course.",
-              "Jax Max Delta est maintenant <a href=\"https://apps.apple.com/app/id6770316527\">sur l’App Store</a>, en français, en anglais et en espagnol. Pour le découvrir : <a href=\"https://jaxmaxdelta.com/fr/\">jaxmaxdelta.com</a>."
+              "Jax Max Delta est maintenant sur l’App Store, en français, en anglais et en espagnol. Pour le découvrir : <a href=\"https://jaxmaxdelta.com/fr/\">jaxmaxdelta.com</a>.",
+              "<a class=\"store-badge\" href=\"\"></a>"
             ]
           ]
         ]
@@ -307,7 +311,8 @@
             "What doesn’t change",
             [
               "I still build it, and I still race with it every week.",
-              "Jax Max Delta is now <a href=\"https://apps.apple.com/app/id6770316527\">on the App Store</a>, in English, French and Spanish. See it at <a href=\"https://jaxmaxdelta.com/en/\">jaxmaxdelta.com</a>."
+              "Jax Max Delta is now on the App Store, in English, French and Spanish. See it at <a href=\"https://jaxmaxdelta.com/en/\">jaxmaxdelta.com</a>.",
+              "<a class=\"store-badge\" href=\"\"></a>"
             ]
           ]
         ]
@@ -340,7 +345,8 @@
             "Lo que no cambia",
             [
               "Sigo desarrollándolo yo, y sigo corriendo con él cada semana.",
-              "Jax Max Delta ya está <a href=\"https://apps.apple.com/app/id6770316527\">en el App Store</a>, en español, inglés y francés. Descúbrelo en <a href=\"https://jaxmaxdelta.com/es/\">jaxmaxdelta.com</a>."
+              "Jax Max Delta ya está en el App Store, en español, inglés y francés. Descúbrelo en <a href=\"https://jaxmaxdelta.com/es/\">jaxmaxdelta.com</a>.",
+              "<a class=\"store-badge\" href=\"\"></a>"
             ]
           ]
         ]

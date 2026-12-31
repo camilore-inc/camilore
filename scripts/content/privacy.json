@@ -38,7 +38,8 @@
       "s9Title": "9. Contact",
       "s9Body": "Pour toute question relative à la confidentialité, vous pouvez écrire à contact@camilore.com.",
       "footerCopy": "© 2026 Camilore Inc. Tous droits réservés.",
-      "footerHome": "Accueil"
+      "footerHome": "Accueil",
+      "appleCredit": "Apple, le logo Apple et iPhone sont des marques de commerce d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc."
     }
   },
   "en": {
@@ -80,7 +81,8 @@
       "s9Title": "9. Contact",
       "s9Body": "For any privacy-related questions, you may contact us at contact@camilore.com.",
       "footerCopy": "© 2026 Camilore Inc. All rights reserved.",
-      "footerHome": "Home"
+      "footerHome": "Home",
+      "appleCredit": "Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc."
     }
   },
   "es": {
@@ -122,7 +124,8 @@
       "s9Title": "9. Contacto",
       "s9Body": "Para cualquier pregunta relacionada con la privacidad, puedes escribirnos a contact@camilore.com.",
       "footerCopy": "© 2026 Camilore Inc. Todos los derechos reservados.",
-      "footerHome": "Inicio"
+      "footerHome": "Inicio",
+      "appleCredit": "Apple, el logotipo de Apple y iPhone son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc."
     }
   }
 }

@@ -2,6 +2,10 @@
 
 The camilore.com website has no version number. Entries are dated.
 
+## 2026-12-30 — Apple's App Store badge
+
+- Apple's official "Download on the App Store" badge (FR/EN/ES artwork, unaltered, one per page) on the home page's Jax Max Delta card, the launch post and the December 8 post, in place of text links. The footer credits Apple.
+
 ## 2026-12-30 — Jax Max Delta is on the App Store
 
 - New post, "Jax Max Delta is now on the App Store", in French, English and Spanish, with the download link.

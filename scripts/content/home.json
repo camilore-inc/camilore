@@ -41,7 +41,8 @@
       "aboutLabel": "À propos de Camilore",
       "aboutBody": "Camilore crée des outils simples et puissants pour mieux comprendre, décider et performer. Notre ambition est de bâtir une petite entreprise moderne, crédible et durable, capable de lancer des produits utiles dans des domaines variés.",
       "footerCopy": "© 2026 Camilore Inc. Tous droits réservés.",
-      "backToTop": "Retour en haut"
+      "backToTop": "Retour en haut",
+      "appleCredit": "Apple, le logo Apple et iPhone sont des marques de commerce d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store est une marque de service d’Apple Inc."
     }
   },
   "en": {
@@ -86,7 +87,8 @@
       "aboutLabel": "About Camilore",
       "aboutBody": "Camilore creates simple, powerful tools to help people understand, decide, and perform. Our ambition is to build a modern, credible, and durable small business capable of launching useful products across different fields.",
       "footerCopy": "© 2026 Camilore Inc. All rights reserved.",
-      "backToTop": "Back to top"
+      "backToTop": "Back to top",
+      "appleCredit": "Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc."
     }
   },
   "es": {
@@ -131,7 +133,8 @@
       "aboutLabel": "Acerca de Camilore",
       "aboutBody": "Camilore crea herramientas simples y poderosas para ayudar a las personas a comprender, decidir y actuar. Nuestra ambición es construir una pequeña empresa moderna, creíble y duradera, capaz de lanzar productos útiles en distintos ámbitos.",
       "footerCopy": "© 2026 Camilore Inc. Todos los derechos reservados.",
-      "backToTop": "Volver arriba"
+      "backToTop": "Volver arriba",
+      "appleCredit": "Apple, el logotipo de Apple y iPhone son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store es una marca de servicio de Apple Inc."
     }
   }
 }

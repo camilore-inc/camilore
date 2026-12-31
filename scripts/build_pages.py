@@ -39,6 +39,10 @@ LOCALES = {"fr": "fr_CA", "en": "en_CA", "es": "es_ES"}
 PAGES = {"home": "index.html", "privacy": "privacy.html"}
 ORG_ID = f"{BASE}/#organization"
 JMD = "https://jaxmaxdelta.com"
+APP_STORE = "https://apps.apple.com/app/id6770316527"
+# Apple's own badge artwork, unaltered and once per page, at least 40 px high.
+# https://developer.apple.com/app-store/marketing/guidelines/
+BADGE_ALT = {"fr": "Télécharger dans l’App Store", "en": "Download on the App Store", "es": "Consíguelo en el App Store"}
 
 
 def blog() -> dict:
@@ -176,6 +180,10 @@ def render(template: str, page: str, lang: str, content: dict) -> str:
     out = re.sub(r'data-href="(\w+)" href="[^"]*"', lambda m: f'data-href="{m[1]}" href="{path_of(m[1], lang)}"', out)
     out = re.sub(r'href="[^"]*" data-jmd-path=""', f'href="{JMD}/{lang}/" data-jmd-path=""', out)
 
+    badge = (f'<a class="store-badge" href="{APP_STORE}"><img src="/assets/images/brand/app-store-badge-{lang}.svg"'
+             f' height="48" alt="{BADGE_ALT[lang]}" /></a>')
+    out = re.sub(r'<a class="store-badge"[^>]*>[\s\S]*?</a>', lambda _: badge, out)
+
     def switch(match: re.Match) -> str:
         code = match.group(1)
         # The French link says ?lang=fr so it wins over a saved English/Spanish choice.
@@ -252,7 +260,7 @@ def blog_meta(page: str, lang: str) -> dict:
 def render_blog(template: str, page: str, lang: str, privacy: dict) -> str:
     """A blog page in the privacy page's layout: its header, footer and styles."""
     common = blog()["common"][lang]
-    keys = ("navHome", "navPrivacy", "navBlog", "footerCopy", "footerHome")
+    keys = ("navHome", "navPrivacy", "navBlog", "footerCopy", "footerHome", "appleCredit")
     shell = re.sub(r'<main class="wrap">[\s\S]*?</main>', lambda _: blog_main(page, lang), template, count=1)
     content = {"text": {key: common[key] for key in keys}, "aria": privacy[lang]["aria"], "meta": blog_meta(page, lang)}
     return render(shell, page, lang, content)
@@ -305,6 +313,8 @@ def check() -> None:
                 problems.append(f"{label}: wrong canonical")
             if re.search(r'aria-label="[^"]*"', source) is None or "_light" in source or "<button" in source:
                 problems.append(f"{label}: labels, duplicate links or JS-only language buttons remain")
+            if source.count('class="store-badge"') > 1:
+                problems.append(f"{label}: Apple allows one App Store badge per page")
             for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', source):
                 json.loads(block)
             for target in re.findall(r'(?:href|src)="(/[^"#?]*)', source):
